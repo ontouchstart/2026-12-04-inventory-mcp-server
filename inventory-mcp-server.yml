@@ -1,0 +1,21 @@
+services:
+  inventory-mcp-server:
+    build:
+      context: .
+      dockerfile: inventory-mcp-server.dockerfile
+    ports:
+      - "3000:3000"
+    command: cargo run
+    deploy:
+      resources:
+        limits:
+          memory: 8G
+        reservations:
+          memory: 4G
+    environment:
+      - CARGO_TARGET_DIR=/var/tmp/cargo-target
+    volumes:
+      - ./home:/home
+    working_dir: /home/inventory-mcp-server
+    stop_grace_period: 30s 
+
