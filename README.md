@@ -1,7 +1,10 @@
 # 2026-12-04-inventory-mcp-server
 
-[ALP](ALP)
+![](IMG_5056.PNG)
 
+![](IMG_5057.PNG)
+
+[ALP](ALP)
 
 ![](4.06.04.png)
 
